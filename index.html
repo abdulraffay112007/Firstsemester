@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty-care | Home </title>
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- haeder code start -->
+    <header>
+        <div class="part-1">
+            <div class="logo">
+                <img src="images/logo.png" alt="">
+            </div>
+        </div>
+        <div class="part-2">
+            <div id="icon">
+                <i class="fa-brands fa-square-instagram"></i>
+                <i class="fa-brands fa-square-facebook"></i>
+                <i class="fa-brands fa-square-linkedin"></i>
+            </div>
+            <div class="navigation">
+                <nav>
+                    <ul>
+                        <li><a href="index.html">home</a></li>
+                        <li><a href="#hair">procucts</a></li>
+                        <li><a href="#contact-form">conatct us</a></li>
+                        <li><a href="#about-head">about us</a></li>
+                        <li><a href="#gallery-section">gallery</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div id="icon">
+
+                <!-- OFFCANVAS-2 -->
+                <i class="ri-user-line" data-bs-toggle="offcanvas" data-bs-target="#desktopOffcanvas-2"
+                    aria-controls="desktopOffcanvas-2"></i>
+
+                <div class="offcanvas offcanvas-end myoffcanvas" id="desktopOffcanvas-2" tabindex="-1"
+                    aria-labelledby="offcanvasLabel">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="offcanvasLabel-2">Login</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+
+                    <div class="offcanvas-body">
+                        <div class="form-floating mb-3">
+                            <input type="email" class="form-control" id="inputEmail" placeholder="Email" required>
+                            <label for="inputEmail">E-mail*</label>
+                        </div>
+                        <div class="form-floating mb-3">
+                            <input type="password" class="form-control" id="inputPassword" placeholder="Password"
+                                required>
+                            <label for="inputPassword">Password*</label>
+                        </div>
+                        <div class="mb-3">
+                            <button id="inputSubmit" class="form-control text-white py-3"
+                                style="background-color: #b58d85;">Login</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- OFFCANVAS-3 -->
+                <i class="ri-shopping-cart-line" data-bs-toggle="offcanvas" data-bs-target="#desktopOffcanvas-3"
+                    aria-controls="desktopOffcanvas-3"><span class="badge text-bg-dark">0</span></i>
+                <div class="offcanvas offcanvas-end myoffcanvas" id="desktopOffcanvas-3" tabindex="-1"
+                    aria-labelledby="offcanvasLabel">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="offcanvasLabel-3"> <i class="ri-shopping-cart-line"></i>Shopping
+                            Cart</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body">
+
+                    </div>
+                    <div class="p-3 border-top">
+                        <p class="d-flex justify-content-between m-0">
+                            <span>Subtotal:</span>
+                            <small id="cartSubtotal">PKR. 0</small>
+                        </p>
+                        <p class="d-flex justify-content-between m-0">
+                            <span>Total:</span>
+                            <small id="cartTotal">PKR. 0</small>
+                        </p>
+                    </div>
+                    <div class="p-3 border-top">
+                        <button class="btn btn-dark w-100 mb-2" id="checkoutBtn">Checkout</button>
+                        <button class="btn btn-outline-danger w-100" id="clearCartBtn">Clear Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!--header code end  -->
+    <!-- hero section start -->
+    <section>
+    </section>
+    <div id="carouselExampleIndicators" class="carousel slide container">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner" id="content">
+            <div class="carousel-item active">
+                <p>Best Price & qaulity</p>
+                <strong>WEDDING KITS</strong><br><br>
+                <a href="#wedding" id="buttons">View Section</a>
+            </div>
+            <div class="carousel-item">
+                <p>Best Price & qaulity</p>
+                <strong>MAKE-UP KITS</strong><br><br>
+                <a href="#makeup" id="buttons">View Section</a>
+            </div>
+            <div class="carousel-item">
+                <p>Best Price & qaulity</p>
+                <strong> SKIN care</strong><br><br>
+                <a href="#category-section" id="buttons">View Section</a>
+            </div>
+        </div>
+        <button class="carousel-control-prev  btn " type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev"
+            style="border: 1px solid; width:50px;height:50px; text-align: center; margin-top: 250px; border-radius:50%;background-color: #C19A6B;">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next btn btn-outline-success" type="button"
+            data-bs-target="#carouselExampleIndicators" data-bs-slide="next"
+            style="border: 1px solid; width:50px;height:50px; text-align: center; margin-top: 250px; border-radius:50%;background-color: #C19A6B;">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <!-- hero section end -->
+    <!-- aboust us code start -->
+    <div id="about-head">
+        <h2>
+            About us
+        </h2>
+    </div>
+    <div class="about-us">
+        <div id="video-container">
+            <video autoplay muted loop>
+                <source src="v2.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="about-content">
+            <h3>Because you deserve to glow naturally.</h3>
+            <p>At Beauty Care, we believe that beauty starts with self-care. <br>
+                Our products are crafted with love and designed to enhance your natural glow from skincare and hair
+                essentials to luxury makeup kits. <br>
+                We focus on quality, comfort, and confidence, so you can look and feel your best every day.
+                With every collection, our goal is to bring you premium products that are safe, gentle, and effective
+                blending nature's best ingredients with modern beauty trends.</p>
+            <a href="#hair" class="btn">Shop Now</a>
+        </div>
+    </div>
+    <!-- about us code end -->
+    <!-- product section -->
+    <div class="category-section" id="hair">
+        <h2>Hair & Skin Care</h2>
+
+        <div class="product-carousel">
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-1.webp" alt="">
+                    <div id="btn">
+                        <button data-name="Rosemary & Onion Conditioner" data-price="Rs.1425"
+                            data-image="images/PIC-1.webp"><span><i class=" fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Rosemary & Onion Conditioner</p>
+                    <strong><del>Rs.1,900</del><span>Rs.1,425</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-2.webp" alt="">
+                    <div id="btn">
+                        <button data-name="Hair Repair Conditioner" data-price="Rs.1649"
+                            data-image="images/PIC-2.webp"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Hair Repair Conditioner</p>
+                    <strong><del>Rs.2,199</del><span>Rs.1,649</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-3.webp" alt="">
+                    <div id="btn">
+                        <button data-name="Nourishing Hair Mask" data-price="Rs.2390"
+                            data-image="images/PIC-3.webp"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Nourishing Hair Mask</p>
+                    <strong><del>Rs.3,186</del><span>Rs.2,390</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-4.webp" alt="">
+                    <div id="btn">
+                        <button data-name="Aloe Vera Gel" data-price="Rs.1080" data-image="images/PIC-4.webp"><span><i
+                                    class="fa-solid fa-bag-shopping"></i></span>Add to card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Aloe Vera Gel</p>
+                    <strong><del>Rs.1,440</del><span>Rs.1,080</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-5.webp" alt="">
+                    <div id="btn">
+                        <button data-name="Vitamin E Face Wash" data-price="Rs.413"
+                            data-image="images/PIC-5.webp"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Vitamin E Face Wash</p>
+                    <strong><del>Rs.550</del><span>Rs.413</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-.webp" alt="">
+                    <div id="btn">
+                        <button data-name="Rice Face Wash & Scrub" data-price="Rs.600"
+                            data-image="images/PIC-.webp"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Rice Face Wash & Scrub</p>
+                    <strong><del>Rs.800</del><span>Rs.600</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-8.webp" alt="">
+                    <div id="btn">
+                        <button data-name="Hydrating Aloe Vera Face Wash" data-price="Rs.413"
+                            data-image="images/PIC-8.webp"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Hydrating Aloe Vera Face Wash</p>
+                    <strong><del>Rs.550</del><span>Rs.413</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-9.webp" alt="">
+                    <div id="btn">
+                        <button data-name="Saffron Face Wash" data-price="Rs.974"
+                            data-image="images/PIC-9.webp"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Saffron Face Wash</p>
+                    <strong><del>Rs.1,290</del><span>Rs.974</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-6.webp" alt="">
+                    <div id="btn">
+                        <button data-name="Niacinamide + Zinc Skin Serum" data-price="Rs.1124"
+                            data-image="images/PIC-6.webp"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Niacinamide + Zinc Skin Serum</p>
+                    <strong><del>Rs.1,499</del><span>Rs.1,124</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-7.webp" alt="">
+                    <div id="btn">
+                        <button data-name="Triple Correction Eye Serum" data-price="Rs.675"
+                            data-image="images/PIC-7.webp"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Triple Correction Eye Serum</p>
+                    <strong><del>Rs.900</del><span>Rs.675</span></strong>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="category-section" id="Nail">
+        <h2>Nail Pant & Nail Arts</h2>
+        <div class="product-carousel">
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-10.avif" alt="">
+                    <div id="btn">
+                        <button data-name="Colorist Nail Paint - ST001 - Moulin Rouge" data-price="Rs.353"
+                            data-image="images/PIC-10.avif"><span><i class=" fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Colorist Nail Paint - ST001 - Moulin Rouge</p>
+                    <strong><del>Rs.470</del><span>Rs.353</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-11.avif" alt="">
+                    <div id="btn">
+                        <button data-name="Colorist Nail Paint - ST303 - Glass Slipper" data-price="Rs.353"
+                            data-image="images/PIC-11.avif"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Colorist Nail Paint - ST303 - Glass Slipper</p>
+                    <strong><del>Rs.470</del><span>Rs.353</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-12.webp" alt="">
+                    <div id="btn">
+                        <button data-name="Colorist Nail Paint - ST064 - Midnight Sky" data-price="Rs.353"
+                            data-image="images/PIC-12.webp"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Colorist Nail Paint - ST064 - Midnight Sky</p>
+                    <strong><del>Rs.470</del><span>Rs.353</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-13.webp" alt="">
+                    <div id="btn">
+                        <button data-name="Colorist Nail Paint - ST061 - Stone" data-price="Rs.353"
+                            data-image="images/PIC-13.webp"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Colorist Nail Paint - ST061 - Stone</p>
+                    <strong><del>Rs.470</del><span>Rs.353</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-14.webp" alt="">
+                    <div id="btn">
+                        <button data-name="Colorist Nail Paint - ST009 - Red Lips" data-price="Rs.353"
+                            data-image="images/PIC-14.webp"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Colorist Nail Paint - ST009 - Red Lips</p>
+                    <strong><del>Rs.470</del><span>Rs.353</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-15.webp" alt="">
+                    <div id="btn">
+                        <button data-name="Fingrs EDGE Fashion Nails 24 Nails" data-price="Rs.599"
+                            data-image="images/PIC-15.webp"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Fingrs EDGE Fashion Nails 24 Nails</p>
+                    <strong><del>Rs.800</del><span>Rs.599</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-16.png" alt="">
+                    <div id="btn">
+                        <button data-name="Fingrs Edge Fashion Nails, 24 Nails #31618" data-price="Rs.599"
+                            data-image="images/PIC-16.png"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Fingrs Edge Fashion Nails, 24 Nails #31618</p>
+                    <strong><del>Rs.800</del><span>Rs.599</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-17.webp" alt="">
+                    <div id="btn">
+                        <button data-name="Fingrs EDGE Fashion Nails 24 Nails Unas #31112" data-price="Rs.850"
+                            data-image="images/PIC-17.webp"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Fingrs EDGE Fashion Nails 24 Nails Unas #31112</p>
+                    <strong><del>Rs.999</del><span>Rs.850</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-18.webp" alt="">
+                    <div id="btn">
+                        <button data-name="Fingrs EDGE Fashion Nails 24 Nails Unas (#31112)" data-price="Rs.850"
+                            data-image="images/PIC-18.webp"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Fingrs EDGE Fashion Nails 24 Nails Unas (#31112)</p>
+                    <strong><del>Rs.999</del><span>Rs.850</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-19.webp" alt="">
+                    <div id="btn">
+                        <button data-name=" Nails Latest Salon Looks 24 Nails #71523 Long" data-price="Rs.999"
+                            data-image="images/PIC-19.webp"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p> Nails Latest Salon Looks 24 Nails #71523 Long</p>
+                    <strong><del>Rs.1,150</del><span>Rs.999</span></strong>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="category-section" id="makeup">
+        <h2>Makeup kits</h2>
+        <div class="product-carousel">
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-20.avif" alt="">
+                    <div id="btn">
+                        <button data-name="Bridal Makeup kit" data-price="Rs.999"
+                            data-image="images/PIC-20.avif"><span><i class=" fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Bridal Makeup kit</p>
+                    <strong><del>Rs.1,250</del><span>Rs.999</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-21.avif" alt="">
+                    <div id="btn">
+                        <button data-name="NEW MAKE UP PALETTE BB" data-price="Rs.1649"
+                            data-image="images/PIC-21.avif"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>NEW MAKE UP PALETTE BB</p>
+                    <strong><del>Rs.1,100</del><span>Rs.950</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-22.avif" alt="">
+                    <div id="btn">
+                        <button data-name="Makeup Eyeshadow book Kit" data-price="Rs.2390"
+                            data-image="images/PIC-22.avif"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Makeup Eyeshadow book Kit</p>
+                    <strong><del>Rs.2,000</del><span>Rs.1,899</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-23.avif" alt="">
+                    <div id="btn">
+                        <button data-name="Ultimate All-in-One Makeup Kit for Women - 12-Piece Set with"
+                            data-price="Rs.2,562" data-image="images/PIC-23.avif"><span><i
+                                    class="fa-solid fa-bag-shopping"></i></span>Add to card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Ultimate All-in-One Makeup Kit for Women - 12-Piece Set with</p>
+                    <strong><del>Rs.2,899</del><span>Rs.2,562</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-24.avif" alt="">
+                    <div id="btn">
+                        <button data-name="Best Quality Professional Makeup Palette KIT" data-price="Rs.413"
+                            data-image="images/PIC-24.avif"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Best Quality Professional Makeup Palette KIT</p>
+                    <strong><del>Rs.11,000</del><span>Rs.9,995</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-25.avif" alt="">
+                    <div id="btn">
+                        <button data-name="Tijarat Online Pack of 4 Makeup Deals for Women And for girls"
+                            data-price="Rs.999" data-image="images/PIC-25.avif"><span><i
+                                    class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Tijarat Online Pack of 4 Makeup Deals for Women And for girls</p>
+                    <strong><del>Rs.1,165</del><span>Rs.999</span></strong>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="category-section" id="wedding">
+        <h2>Wedding kits</h2>
+        <div class="product-carousel">
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-26.jpg" alt="">
+                    <div id="btn">
+                        <button data-name="Modern wedding-makeup-kit light-pink" data-price="Rs.1400"
+                            data-image="images/PIC-20.avif"><span><i class=" fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Modern wedding-makeup-kit light-pink</p>
+                    <strong><del>Rs.1,550</del><span>Rs.1,400</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-27.jpeg" alt="">
+                    <div id="btn">
+                        <button data-name="Modern wedding-makeup-kit color-red" data-price="Rs.1400"
+                            data-image="images/PIC-27.jpeg"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Modern wedding-makeup-kit color-red</p>
+                    <strong><del>Rs.1,550</del><span>Rs.1,400</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-28.jpeg" alt="">
+                    <div id="btn">
+                        <button data-name="Modern designed wedding-makeup-kit color-red square-shap-box"
+                            data-price="Rs.1899" data-image="images/PIC-28.jpeg"><span><i
+                                    class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Modern designed wedding-makeup-kit color-red square-shap-box</p>
+                    <strong><del>Rs.2,000</del><span>Rs.1,899</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-29.jpeg" alt="">
+                    <div id="btn">
+                        <button data-name="More moder look this wedding makeup-kit and look like bag"
+                            data-price="Rs.2,000" data-image="images/PIC-29.jpeg"><span><i
+                                    class="fa-solid fa-bag-shopping"></i></span>Add to card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>More moder look this wedding makeup-kit and look like bag</p>
+                    <strong><del>Rs.2,399</del><span>Rs.2,000</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-24.avif" alt="">
+                    <div id="btn">
+                        <button data-name="Best Quality Professional Makeup Palette KIT" data-price="Rs.413"
+                            data-image="images/PIC-24.avif"><span><i class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Best Quality Professional Makeup Palette KIT</p>
+                    <strong><del>Rs.11,000</del><span>Rs.9,995</span></strong>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image">
+                    <img src="images/PIC-30.jpg" alt="">
+                    <div id="btn">
+                        <button data-name="Modern style and beautifull heart-shape wedding-makeup-kit"
+                            data-price="Rs.1,999" data-image="images/PIC-30.jpg"><span><i
+                                    class="fa-solid fa-bag-shopping"></i></span>Add to
+                            card</button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <p>Tijarat Online Pack of 4 Makeup Deals for Women And for girls</p>
+                    <strong><del>Rs.2,265</del><span>Rs.1,999</span></strong>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- gallery ection -->
+    <div id="about-head">
+        <h2>
+            Gallery Section
+        </h2>
+    </div>
+    <div id="gallery-section">
+        <div class="gallery-img">
+            <img src="images/PIC-1.webp" alt="">
+        </div>
+        <div class="gallery-img">
+            <img src="images/PIC-5.webp" alt="">
+        </div>
+        <div class="gallery-img">
+            <img src="images/PIC-6.webp" alt="">
+        </div>
+        <div class="gallery-img">
+            <img src="images/PIC-25.avif" alt="">
+        </div>
+        <div class="gallery-img">
+            <img src="images/PIC-14.webp" alt="">
+        </div>
+        <div class="gallery-img">
+            <img src="images/PIC-15.webp" alt="">
+        </div>
+        <div class="gallery-img">
+            <img src="images/PIC-13.webp" alt="">
+        </div>
+        <div class="gallery-img">
+            <img src="images/PIC-30.jpg" alt="">
+        </div>
+        <div class="gallery-img">
+            <img src="images/PIC-24.avif" alt="">
+        </div>
+        <div class="gallery-img">
+            <img src="images/PIC-4.webp" alt="">
+        </div>
+    </div>
+    <!-- contact us  -->
+    <div id="contact-form">
+        <h2>contact us</h2>
+        <div class="form-map">
+            <div class="map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3616.0006086310473!2d67.06286237520487!3d25.000095277838312!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb34119e8d20e11%3A0x3586f7b7c73d4baf!2sAptech%20Learning%20Surjani%20Center!5e0!3m2!1sen!2s!4v1760463316078!5m2!1sen!2s"
+                    width="100%" height="470" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="form-overly">
+                <form class="row g-3">
+                    <div class="col-md-6">
+                        <label for="inputCity" class="form-label">Firstname</label>
+                        <input type="text" class="form-control" id="inputCity">
+                    </div>
+                    <div class="col-md-6">
+                        <label for="inputEmail4" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="inputEmail4">
+                    </div>
+                    <div class="col-12">
+                        <label for="floatinginputsubject">Subject</label>
+                        <input type="text" class="form-control" id="inputsubject">
+                    </div>
+                    <div class="form-floating">
+                        <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2"
+                            style="height: 100px"></textarea>
+                        <label for="floatingTextarea2">Comments</label>
+                    </div>
+                    <div class="col-12">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="gridCheck">
+                            <label class="form-check-label" for="gridCheck">
+                                agree to submit this form
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="col-12">
+                        <button type="submit" class="btn">Sign in</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <!-- footer scetion -->
+    <footer>
+        <div id="footer-first-part">
+            <div class="row container mx-5">
+                <div class="footer-cat-1 col-lg-3 col-md-6 col-sm-6">
+                    <small>contact us</small>
+                    <ul>
+                        <li><i class="ri-map-pin-2-line"></i> House 555, Link Road 3, sindhi hotel , Cantt, karachi.
+                        </li>
+                        <li><i class="ri-mail-line"></i>raffay112007@gmail.com</li>
+                        <li><i class="ri-phone-line"></i> +92 3265983201</li>
+                    </ul>
+                </div>
+                <div class="footer-cat-1 col-lg-3 col-md-6 col-sm-6">
+                    <small>about of beauty-care</small>
+                    <ul>
+                        <li><a href="#Nail">nail pants</a> </li>
+                        <li><a href="#Nail">nail arts</a></li>
+                        <li><a href="#makeup">makeup-kit</a></li>
+                        <li><a href="#wedding">wedding-kit</a></li>
+                        <li><a href="#hair">hair & shin care</a></li>
+                    </ul>
+                </div>
+                <div class="footer-cat-1 col-lg-3 col-md-6 col-sm-6">
+                    <small>Company</small>
+                    <ul>
+                        <li><a href="#contact-form">Contact us</a> </li>
+                        <li><a href="#about-head">about us</a></li>
+                        <li><a href="#gallery-section">gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-cat-1 col-lg-3 col-md-6 col-sm-6">
+                    <small>E-mail sign up</small>
+                    <ul>
+                        <li><a href="">Sign up</a> for Trend Aura emails and receive the latest <br> news from the
+                            Maison,
+                            including
+                            exclusive online <br> pre-launches and new collections</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div id="footer-sec-part">
+            <p>© 2025 Beauty-care INC. ALL RIGHTS RESERVED</p>
+        </div>
+    </footer>
+    
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+
+</html>
